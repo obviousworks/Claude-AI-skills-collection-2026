@@ -91,6 +91,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **Webapp Testing** | Tests local web apps using Playwright for UI verification | [Source](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/webapp-testing) |
 | **AWS CDK Plugin** | AWS CDK development with integrated MCP server for IaC | [Source](https://github.com/zxkane/aws-skills/tree/main/skills/aws-cdk-development) |
 | **feature-planning** | Break down feature requests into detailed, implementable plans | [Source](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/feature-planning) |
+| **agent-cards-skill** | Manage prepaid virtual Visa cards for AI agents. Create cards, check balances, view credentials, close cards, and get support via MCP tools. | [Source](https://github.com/agent-cards/skill) |
 
 ---
 ## 📊 Data & Analysis
