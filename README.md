@@ -117,7 +117,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 
 ---
 ## 💻 Development & Code Tools
-*16 skills*
+*17 skills*
 
 | Name | Description | Link |
 |------|-------------|------|
@@ -137,6 +137,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 | **claude-starter** | Production-ready Claude Code configuration template with 40 auto-activating skills and TOON format support | [Source](https://github.com/raintree-technology/claude-starter) |
 | **move-code-quality-skill** | Analyze Move language packages against the official Move Book Code Quality Checklist *(updated 2025)* | [Source](https://github.com/1NickPappas/move-code-quality-skill) |
 | **claude-code-terminal-title** | Give each Claude Code terminal window a dynamic title describing the current work | [Source](https://github.com/bluzername/claude-code-terminal-title) |
+| **grafana-llmops-forge** | Audits a Grafana instance, forges & deploys LLM observability dashboards (FinOps by sovereignty, gateway SLOs, agents/RAG, EU AI Act), then verifies the rendering visually. Python stdlib only — zero dependencies. | [Source](https://github.com/alebgl77/grafana-llmops-forge) |
 
 ---
 ## 📊 Data & Analysis
