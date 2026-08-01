@@ -279,6 +279,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 | **Lead Research Assistant** | Identify and qualify leads with outreach strategies | [Source](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant) |
 
 ---
+| **linkedin-growth** | Import leads from LinkedIn or Sales Navigator searches, qualify them against an ideal-customer profile, schedule safe connection invites across accounts, track acceptances, and withdraw stale pending requests. | [Source](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin-growth) |
 ## 📈 Productivity & Organization
 *3 skills*
 
