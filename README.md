@@ -279,6 +279,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 | **Lead Research Assistant** | Identify and qualify leads with outreach strategies | [Source](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant) |
 
 ---
+| **linkedin-skills** | Fetch LinkedIn profiles, search people and companies, send messages, manage connections, create posts, react, comment, and run custom LinkedIn workflows from Claude Code, Codex, Cursor, and Windsurf. | [Source](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) |
 ## 📈 Productivity & Organization
 *3 skills*
 
