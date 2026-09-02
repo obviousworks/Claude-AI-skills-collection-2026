@@ -6,12 +6,12 @@ Anthropic Skills are modular tools that extend the capabilities of Claude AI —
 
 This repository gathers and organizes publicly available Claude Skills, including both official tools by Anthropic and creative contributions from the community. Browse by category, explore capabilities, and kickstart your own Skill creation.
 
-![Skills](https://img.shields.io/badge/skills-94-blue) ![Categories](https://img.shields.io/badge/categories-15-green) ![Links checked](https://img.shields.io/badge/links%20checked-Jul%202026-brightgreen) ![Standard](https://img.shields.io/badge/Agent%20Skills-open%20standard-orange)
+![Skills](https://img.shields.io/badge/skills-95-blue) ![Categories](https://img.shields.io/badge/categories-15-green) ![Links checked](https://img.shields.io/badge/links%20checked-Jul%202026-brightgreen) ![Standard](https://img.shields.io/badge/Agent%20Skills-open%20standard-orange)
 
 > 💡 **Note:** Skills require Claude Pro, Max, Team, or Enterprise access with code execution enabled.
 > Since December 2025, Agent Skills are also an **open standard** ([agentskills.io](https://agentskills.io)) — a skill you build for Claude can, in principle, run on any platform that adopts the spec.
 
-*Last reviewed: July 2026 · 94 skills across 15 categories · all source links verified against the GitHub API.*
+*Last reviewed: July 2026 · 95 skills across 15 categories · all source links verified against the GitHub API.*
 
 ---
 ## ⭐ Featured: Agentic Engineering Starter-Stack
@@ -140,7 +140,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 
 ---
 ## 📊 Data & Analysis
-*3 skills*
+*4 skills*
 
 | Name | Description | Link |
 |------|-------------|------|
@@ -148,6 +148,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 | **root-cause-tracing** | Trace and diagnose the source of data or logic errors | [Source](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/root-cause-tracing.md) |
 | **postgres** | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support | [Source](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) |
 
+| **honest-dataviz** | Charts and dashboards whose every figure reconciles to a total the source file asserts, with the eleven-principle doctrine and a build gate that enforces it | [Source](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence) |
 ---
 ## 🔬 Scientific & Research Tools
 *6 skills*
