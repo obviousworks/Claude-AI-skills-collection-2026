@@ -277,6 +277,7 @@ Official Skills are created by Anthropic and auto-invoked when relevant. You can
 | **Competitive Ads Extractor** | Extract and analyze competitors' ads | [Source](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor) |
 | **Domain Name Brainstormer** | Generate domain ideas and check availability | [Source](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer) |
 | **Lead Research Assistant** | Identify and qualify leads with outreach strategies | [Source](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant) |
+| **mailtrap-skills** | Agent skills for Mailtrap: email sending via API/SMTP, domain setup, and contacts management | [Source](https://github.com/mailtrap/mailtrap-skills) |
 
 ---
 ## 📈 Productivity & Organization
